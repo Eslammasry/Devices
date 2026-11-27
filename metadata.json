@@ -1,0 +1,6 @@
+{
+  "name": "AMANAH – Charity Warehouse Management",
+  "description": "Managing Resources, Supporting Lives. Simple bilingual Arabic and English warehouse management system for Al-Gam'eya Al-Shareya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
