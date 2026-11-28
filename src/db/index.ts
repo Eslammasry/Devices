@@ -13,6 +13,7 @@ export const createPool = () => {
       user: process.env.SQL_USER,
       password: process.env.SQL_PASSWORD,
       database: process.env.SQL_DB_NAME,
+      ssl: true,
       max: 10,
       connectionTimeoutMillis: 15000,
     });
@@ -21,6 +22,7 @@ export const createPool = () => {
       console.error('Unexpected error on idle SQL pool client:', err);
     });
   }
+
   return global._postgresPool;
 };
 
